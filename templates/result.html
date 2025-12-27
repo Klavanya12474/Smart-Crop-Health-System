@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prediction Result</title>
+<style>
+body{font-family:Arial;background:#fffbea;text-align:center;}
+.card{
+    width:400px;margin:60px auto;background:white;padding:20px;
+    border-radius:15px;box-shadow:0 0 15px #ccc;
+}
+h2{color:#2b7a0b;}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h2>🩺 Prediction Result</h2>
+
+<p><b>Disease:</b> {{ disease }}</p>
+<p><b>Plant:</b> {{ plant }}</p>
+<p><b>Treatment:</b> {{ fertilizer }}</p>
+
+<hr>
+
+<h3>🌍 Environment Data</h3>
+<p>Soil: {{ soil }}</p>
+<p>Temperature: {{ temperature }}°C</p>
+<p>Humidity: {{ humidity }}%</p>
+
+{% if environment_warning %}
+<div style="color:red; font-weight:bold;">{{ environment_warning }}</div>
+{% endif %}
+
+<br><br>
+<a href="/">⬅ Back to Home</a>
+</div>
+
+</body>
+</html>

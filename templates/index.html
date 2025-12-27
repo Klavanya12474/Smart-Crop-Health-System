@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>🌿 Crop Disease Detector</title>
+<style>
+body{
+    font-family: Arial;
+    background: #eafbea;
+    text-align:center;
+}
+.container{
+    background:white;
+    width:400px;
+    margin:60px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px #ccc;
+}
+input,select{
+    width:90%;
+    padding:10px;
+    margin:8px;
+    border-radius:8px;
+}
+button{
+    padding:12px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    width:95%;
+}
+button:hover{background:#218838;}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>🌱 Crop Disease Prediction</h2>
+
+<form action="/predict" method="POST" enctype="multipart/form-data">
+    <label>📸 Upload Leaf Image:</label><br>
+    <input type="file" name="file" required><br><br>
+
+    <label>🌍 Soil Type:</label>
+    <select name="soil">
+        <option>Black Soil</option>
+        <option>Red Soil</option>
+        <option>Sandy</option>
+        <option>Clay</option>
+        <option>Loamy</option>
+    </select><br>
+
+    <label>🌡️ Temperature (°C):</label>
+    <input type="number" name="temperature" placeholder="ex: 32">
+
+    <label>💧 Humidity (%):</label>
+    <input type="number" name="humidity" placeholder="ex: 75"><br>
+
+    <button type="submit">🚀 Predict Disease</button>
+</form>
+</div>
+</body>
+</html>
